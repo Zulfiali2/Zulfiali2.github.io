@@ -1,107 +1,107 @@
 {
   "rossmckinley-com": {
-    "performance": 61,
+    "performance": 68,
     "accessibility": 85,
     "bestPractices": 74,
     "seo": 85,
-    "lcp": "2.0 s",
-    "tested": "2026-11-23"
+    "lcp": "1.6 s",
+    "tested": "2026-11-30"
   },
   "faaccountants-com": {
+    "performance": 90,
+    "accessibility": 93,
+    "bestPractices": 74,
+    "seo": 100,
+    "lcp": "1.8 s",
+    "tested": "2026-11-30"
+  },
+  "fiscalfocusaccountantsltd-uk": {
+    "performance": 85,
+    "accessibility": 80,
+    "bestPractices": 96,
+    "seo": 77,
+    "lcp": "2.0 s",
+    "tested": "2026-11-30"
+  },
+  "whiteweaveraccountants-com": {
+    "performance": 96,
+    "accessibility": 89,
+    "bestPractices": 74,
+    "seo": 100,
+    "lcp": "1.2 s",
+    "tested": "2026-11-30"
+  },
+  "medtaxadvisors-co-uk": {
+    "performance": 84,
+    "accessibility": 88,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "2.2 s",
+    "tested": "2026-11-30"
+  },
+  "pacifichorizon-ae": {
     "performance": 74,
     "accessibility": 93,
     "bestPractices": 74,
     "seo": 100,
-    "lcp": "3.3 s",
-    "tested": "2026-11-23"
-  },
-  "fiscalfocusaccountantsltd-uk": {
-    "performance": 78,
-    "accessibility": 80,
-    "bestPractices": 96,
-    "seo": 77,
-    "lcp": "2.4 s",
-    "tested": "2026-11-23"
-  },
-  "whiteweaveraccountants-com": {
-    "performance": 78,
-    "accessibility": 89,
-    "bestPractices": 74,
-    "seo": 100,
-    "lcp": "1.8 s",
-    "tested": "2026-11-23"
-  },
-  "medtaxadvisors-co-uk": {
-    "performance": 73,
-    "accessibility": 88,
-    "bestPractices": 100,
-    "seo": 92,
-    "lcp": "2.6 s",
-    "tested": "2026-11-23"
-  },
-  "pacifichorizon-ae": {
-    "performance": 65,
-    "accessibility": 93,
-    "bestPractices": 74,
-    "seo": 100,
-    "lcp": "5.0 s",
-    "tested": "2026-11-23"
+    "lcp": "3.6 s",
+    "tested": "2026-11-30"
   },
   "aqftrading-co-uk": {
-    "performance": 84,
+    "performance": 82,
     "accessibility": 91,
     "bestPractices": 96,
     "seo": 100,
-    "lcp": "2.6 s",
-    "tested": "2026-11-23"
+    "lcp": "3.0 s",
+    "tested": "2026-11-30"
   },
   "cubelinelondonltd-co-uk": {
-    "performance": 94,
+    "performance": 93,
     "accessibility": 86,
     "bestPractices": 100,
     "seo": 77,
-    "lcp": "1.4 s",
-    "tested": "2026-11-23"
+    "lcp": "1.5 s",
+    "tested": "2026-11-30"
   },
   "gloryfashion-co-uk": {
-    "performance": 79,
+    "performance": 77,
     "accessibility": 87,
     "bestPractices": 100,
     "seo": 92,
-    "lcp": "2.9 s",
-    "tested": "2026-11-23"
+    "lcp": "3.3 s",
+    "tested": "2026-11-30"
   },
   "naseergarments-com": {
-    "performance": 94,
+    "performance": 95,
     "accessibility": 92,
     "bestPractices": 96,
     "seo": 54,
-    "lcp": "1.3 s",
-    "tested": "2026-11-23"
+    "lcp": "1.2 s",
+    "tested": "2026-11-30"
   },
   "silvervictoryfashion-com": {
-    "performance": 63,
+    "performance": 71,
     "accessibility": 82,
     "bestPractices": 79,
     "seo": 85,
-    "lcp": "23.9 s",
-    "tested": "2026-11-23"
+    "lcp": "23.6 s",
+    "tested": "2026-11-30"
   },
   "ayuraholisticwellness-co-uk": {
-    "performance": 68,
+    "performance": 66,
     "accessibility": 78,
     "bestPractices": 100,
     "seo": 77,
-    "lcp": "4.3 s",
-    "tested": "2026-11-23"
+    "lcp": "4.9 s",
+    "tested": "2026-11-30"
   },
   "ridleybeautyzone-co-uk": {
-    "performance": 70,
+    "performance": 69,
     "accessibility": 89,
     "bestPractices": 78,
     "seo": 85,
-    "lcp": "5.4 s",
-    "tested": "2026-11-23"
+    "lcp": "5.3 s",
+    "tested": "2026-11-30"
   },
   "lolassaloon-tasneemkausar-com": {
     "performance": 89,
@@ -112,52 +112,52 @@
     "tested": "2026-11-23"
   },
   "hairport-aqftrading-co-uk": {
-    "performance": 79,
+    "performance": 92,
     "accessibility": 86,
     "bestPractices": 78,
     "seo": 85,
-    "lcp": "2.1 s",
-    "tested": "2026-11-23"
+    "lcp": "1.3 s",
+    "tested": "2026-11-30"
   },
   "biters-aqftrading-co-uk": {
-    "performance": 69,
+    "performance": 76,
     "accessibility": 75,
     "bestPractices": 96,
     "seo": 85,
-    "lcp": "3.3 s",
-    "tested": "2026-11-23"
+    "lcp": "2.8 s",
+    "tested": "2026-11-30"
   },
   "smokeyyard-co-uk": {
-    "performance": 63,
+    "performance": 68,
     "accessibility": 93,
     "bestPractices": 78,
     "seo": 85,
-    "lcp": "4.8 s",
-    "tested": "2026-11-23"
+    "lcp": "4.2 s",
+    "tested": "2026-11-30"
   },
   "jdconsortiumltd-uk": {
-    "performance": 72,
+    "performance": 86,
     "accessibility": 88,
-    "bestPractices": 96,
+    "bestPractices": 78,
     "seo": 85,
-    "lcp": "2.8 s",
-    "tested": "2026-11-23"
+    "lcp": "1.9 s",
+    "tested": "2026-11-30"
   },
   "abldesignandbuild-co-uk": {
-    "performance": 79,
-    "accessibility": 95,
+    "performance": 63,
+    "accessibility": 79,
     "bestPractices": 96,
-    "seo": 92,
-    "lcp": "2.1 s",
-    "tested": "2026-11-23"
+    "seo": 75,
+    "lcp": "1.8 s",
+    "tested": "2026-11-30"
   },
   "unionwindows-co-uk": {
-    "performance": 71,
+    "performance": 86,
     "accessibility": 90,
     "bestPractices": 100,
     "seo": 92,
-    "lcp": "2.6 s",
-    "tested": "2026-11-23"
+    "lcp": "1.7 s",
+    "tested": "2026-11-30"
   },
   "elitcurtains-aqftrading-co-uk": {
     "performance": 85,
@@ -168,28 +168,28 @@
     "tested": "2026-10-08"
   },
   "globallinkconsultants-uk": {
-    "performance": 95,
+    "performance": 97,
     "accessibility": 88,
     "bestPractices": 93,
     "seo": 92,
-    "lcp": "1.4 s",
-    "tested": "2026-11-23"
+    "lcp": "1.2 s",
+    "tested": "2026-11-30"
   },
   "nexusmansfield-com": {
-    "performance": 90,
+    "performance": 92,
     "accessibility": 91,
     "bestPractices": 79,
     "seo": 92,
-    "lcp": "1.5 s",
-    "tested": "2026-11-23"
+    "lcp": "1.4 s",
+    "tested": "2026-11-30"
   },
   "thetyresegham-co-uk": {
-    "performance": 68,
+    "performance": 82,
     "accessibility": 88,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "4.8 s",
-    "tested": "2026-11-23"
+    "lcp": "2.9 s",
+    "tested": "2026-11-30"
   },
   "smartechhub-tasneemkausar-com": {
     "performance": 87,
